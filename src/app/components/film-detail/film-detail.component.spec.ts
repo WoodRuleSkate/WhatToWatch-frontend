@@ -105,6 +105,7 @@ export class FilmDetailComponent implements OnInit {
         this.newComment = '';
         this.commentLoading = false;
       },
+      
       error: (err) => {
         console.error('Error adding comment:', err);
         this.commentError = 'Error adding comment';
